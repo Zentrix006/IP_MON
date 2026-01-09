@@ -79,6 +79,16 @@ The tool uses:
 sudo apt install yad curl jq -y
 ```
 
+### Cloning
+
+```bash
+git clone https://github.com/Zentrix006/IP_MON.git
+```
+
+```bash
+cd IP_MON
+```
+
 ### ▶️ Run the tool
 
 ```bash
@@ -144,9 +154,6 @@ It focuses on:
   - Building simple but effective defensive tooling
 
   - Improving situational awareness during security testing
-
----
-
 
 ---
 
